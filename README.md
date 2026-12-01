@@ -125,34 +125,7 @@ If remote front-wheel steering is required, a separate steering actuator and con
 
 ## Repository Structure
 
-```text
-FlySky-4WD-RC-Robo-Racer/
-│
-├── README.md
-├── LICENSE
-├── .gitignore
-│
-├── circuit/
-│   ├── complete-circuit.png
-│   ├── motor-driver-connections.png
-│   └── power-supply-connections.png
-│
-├── images/
-│   ├── chassis.jpg
-│   ├── flysky-transmitter.jpg
-│   ├── receiver.jpg
-│   ├── bts7960-drivers.jpg
-│   └── completed-robot.jpg
-│
-├── docs/
-│   ├── components-list.md
-│   ├── wiring-guide.md
-│   ├── power-system.md
-│   └── working-principle.md
-│
-└── videos/
-    └── demo-link.md
-```
+
 
 ## Safety Precautions
 
